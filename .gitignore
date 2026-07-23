@@ -38,3 +38,12 @@ c5_pin_model_dump.txt
 *.xml
 *_netlist
 *.cdf
+
+# Local tool and simulation products.
+.Xil/
+vivado*.jou
+vivado*.log
+sweeps/
+sim/verilator/reference_ps/obj_dir*/
+sim/verilator/reference_ps/runtime/
+sim/verilator/reference_ps/runs/
